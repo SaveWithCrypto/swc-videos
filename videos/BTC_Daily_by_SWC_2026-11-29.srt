@@ -1,0 +1,231 @@
+1
+00:00:00,350 --> 00:00:03,973
+Hi everyone, and welcome back to Bitcoin Daily by SWC!
+
+2
+00:00:04,293 --> 00:00:06,460
+It's been a really quiet day for Bitcoin,
+
+3
+00:00:06,600 --> 00:00:11,320
+down just over half a percent and sitting around $59,500.
+
+4
+00:00:11,640 --> 00:00:13,302
+But every time it pokes higher,
+
+5
+00:00:13,442 --> 00:00:15,253
+it gets pushed straight back down.
+
+6
+00:00:15,573 --> 00:00:19,170
+So let's see what's going on, for Sunday 29 November.
+
+7
+00:00:20,483 --> 00:00:22,574
+So, over the last 24 hours,
+
+8
+00:00:22,714 --> 00:00:25,870
+Bitcoin dipped to a low of about $58,800,
+
+9
+00:00:26,010 --> 00:00:29,178
+and tagged a high of $60,800 right at the start.
+
+10
+00:00:29,498 --> 00:00:31,895
+It's now at $59,500.
+
+11
+00:00:32,215 --> 00:00:33,436
+And look at this line.
+
+12
+00:00:33,756 --> 00:00:37,705
+There hasn't been a single hourly close above $59,600 all
+
+13
+00:00:37,845 --> 00:00:38,624
+day.
+
+14
+00:00:38,944 --> 00:00:42,131
+Wicks up to $60,500 kept getting sold.
+
+15
+00:00:43,450 --> 00:00:44,841
+Now, quick refresher.
+
+16
+00:00:45,161 --> 00:00:47,607
+There are two markets moving Bitcoin's price.
+
+17
+00:00:47,927 --> 00:00:50,862
+Spot, which is people buying real coins, and futures,
+
+18
+00:00:51,002 --> 00:00:52,512
+which are leveraged bets.
+
+19
+00:00:52,832 --> 00:00:55,600
+Over the last four hours, spot buyers have stepped in,
+
+20
+00:00:55,740 --> 00:00:58,391
+with about $68 million of net buying.
+
+21
+00:00:58,711 --> 00:01:00,413
+Futures have been buying too,
+
+22
+00:01:00,553 --> 00:01:03,670
+around $175 million over four hours.
+
+23
+00:01:03,990 --> 00:01:06,719
+But over the full day, futures are still net sellers,
+
+24
+00:01:06,859 --> 00:01:09,407
+about $261 million.
+
+25
+00:01:09,727 --> 00:01:12,557
+And spot is only about 15% of all the volume,
+
+26
+00:01:12,697 --> 00:01:14,678
+so leverage still has a big say.
+
+27
+00:01:15,983 --> 00:01:17,677
+Next up, open interest.
+
+28
+00:01:17,997 --> 00:01:21,067
+That's the total value of all the leveraged positions that
+
+29
+00:01:21,207 --> 00:01:22,091
+are open.
+
+30
+00:01:22,411 --> 00:01:25,610
+It's up about 0.7% in the last four hours,
+
+31
+00:01:25,750 --> 00:01:27,741
+and around 4% over the week.
+
+32
+00:01:28,061 --> 00:01:30,258
+With the price edging up at the same time,
+
+33
+00:01:30,398 --> 00:01:32,907
+that points to new positions opening, slowly.
+
+34
+00:01:33,227 --> 00:01:35,916
+And funding is near the bottom of its weekly range,
+
+35
+00:01:36,056 --> 00:01:38,397
+so traders aren't paying up much for longs.
+
+36
+00:01:39,717 --> 00:01:41,502
+What about the big institutions?
+
+37
+00:01:41,822 --> 00:01:42,489
+Well,
+
+38
+00:01:42,629 --> 00:01:46,803
+the last five reported sessions for US spot Bitcoin ETFs
+
+39
+00:01:46,943 --> 00:01:48,240
+were all outflows,
+
+40
+00:01:48,380 --> 00:01:50,479
+more than $1.8 billion,
+
+41
+00:01:50,619 --> 00:01:52,691
+with BlackRock doing most of the selling.
+
+42
+00:01:53,011 --> 00:01:55,124
+Just a heads up, it was Thanksgiving week,
+
+43
+00:01:55,264 --> 00:01:58,264
+so flows for Wednesday and Friday aren't reported yet.
+
+44
+00:01:58,584 --> 00:02:00,931
+And it's the weekend, so liquidity is thin.
+
+45
+00:02:02,250 --> 00:02:04,219
+So, here's how I'm thinking about it.
+
+46
+00:02:04,539 --> 00:02:06,945
+The big one is $59,600.
+
+47
+00:02:07,265 --> 00:02:09,126
+If Bitcoin can close above it,
+
+48
+00:02:09,266 --> 00:02:11,539
+that opens the door to $60,000,
+
+49
+00:02:11,679 --> 00:02:14,732
+and then the 24-hour high at $60,800.
+
+50
+00:02:15,052 --> 00:02:17,713
+On the flip side, if we lose $59,000,
+
+51
+00:02:17,853 --> 00:02:19,756
+the bottom of this range gives way,
+
+52
+00:02:19,896 --> 00:02:23,398
+and that low near $58,800 comes back into view.
+
+53
+00:02:24,717 --> 00:02:26,589
+So, two things to keep an eye on.
+
+54
+00:02:26,909 --> 00:02:30,179
+Can we get an hourly close above $59,600,
+
+55
+00:02:30,319 --> 00:02:32,404
+and do those spot buyers keep showing up?
+
+56
+00:02:32,724 --> 00:02:35,325
+Let me know in the comments which way you think it breaks.
+
+57
+00:02:35,645 --> 00:02:37,981
+As always, this isn't financial advice.
+
+58
+00:02:38,301 --> 00:02:40,938
+Thanks so much for watching, and I'll see you tomorrow!
