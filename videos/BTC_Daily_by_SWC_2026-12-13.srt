@@ -1,0 +1,271 @@
+1
+00:00:00,350 --> 00:00:03,973
+Hi everyone, and welcome back to Bitcoin Daily by SWC!
+
+2
+00:00:04,293 --> 00:00:06,807
+Bitcoin's had a quiet but positive weekend,
+
+3
+00:00:06,947 --> 00:00:11,255
+up almost 2% and sitting around $48,400.
+
+4
+00:00:11,575 --> 00:00:14,134
+It finally pushed through a level that held it back all
+
+5
+00:00:14,274 --> 00:00:15,373
+day yesterday.
+
+6
+00:00:15,693 --> 00:00:16,913
+So, will it stick?
+
+7
+00:00:17,233 --> 00:00:19,900
+Let's dig in, for Sunday 13 December.
+
+8
+00:00:21,217 --> 00:00:23,308
+So, over the last 24 hours,
+
+9
+00:00:23,448 --> 00:00:28,187
+Bitcoin dipped to a low of about $47,350 just before
+
+10
+00:00:28,327 --> 00:00:29,595
+midnight,
+
+11
+00:00:29,735 --> 00:00:34,036
+and early this morning it spiked up to $48,760.
+
+12
+00:00:34,356 --> 00:00:35,450
+Here's the thing.
+
+13
+00:00:35,770 --> 00:00:37,045
+For eighteen hours,
+
+14
+00:00:37,185 --> 00:00:41,575
+Bitcoin didn't manage a single hourly close above $48,100.
+
+15
+00:00:41,895 --> 00:00:43,781
+Then, from six o'clock this morning,
+
+16
+00:00:43,921 --> 00:00:46,273
+it's been closing above $48,000.
+
+17
+00:00:46,593 --> 00:00:48,135
+So that's our line to watch.
+
+18
+00:00:49,450 --> 00:00:50,841
+Now, quick refresher.
+
+19
+00:00:51,161 --> 00:00:53,607
+There are two markets moving Bitcoin's price.
+
+20
+00:00:53,927 --> 00:00:56,862
+Spot, which is people buying real coins, and futures,
+
+21
+00:00:57,002 --> 00:00:58,512
+which are leveraged bets.
+
+22
+00:00:58,832 --> 00:01:01,801
+Spot has been a net seller all day, and in the last hour,
+
+23
+00:01:01,941 --> 00:01:03,959
+sellers have clearly had the upper hand.
+
+24
+00:01:04,279 --> 00:01:06,012
+Futures tell a different story.
+
+25
+00:01:06,332 --> 00:01:07,853
+Over the last four hours,
+
+26
+00:01:07,993 --> 00:01:11,852
+futures traders bought around $415 million more than they
+
+27
+00:01:11,992 --> 00:01:12,802
+sold,
+
+28
+00:01:12,942 --> 00:01:14,631
+and that's what pushed the price up.
+
+29
+00:01:14,951 --> 00:01:16,179
+Over the full day,
+
+30
+00:01:16,319 --> 00:01:19,771
+futures are net buyers of about $116 million.
+
+31
+00:01:20,091 --> 00:01:23,430
+And remember, spot is only about 16% of all the volume.
+
+32
+00:01:23,749 --> 00:01:26,062
+So this move is being driven by leverage,
+
+33
+00:01:26,202 --> 00:01:28,396
+not by people buying real coins.
+
+34
+00:01:29,717 --> 00:01:31,411
+Next up, open interest.
+
+35
+00:01:31,731 --> 00:01:34,801
+That's the total value of all the leveraged positions that
+
+36
+00:01:34,941 --> 00:01:35,825
+are open.
+
+37
+00:01:36,145 --> 00:01:38,691
+It's up about 3.4% over the day,
+
+38
+00:01:38,831 --> 00:01:40,343
+while the price went up too.
+
+39
+00:01:40,663 --> 00:01:43,110
+That usually means new positions are opening,
+
+40
+00:01:43,250 --> 00:01:44,994
+and with futures doing the buying,
+
+41
+00:01:45,134 --> 00:01:46,772
+that's mostly fresh longs.
+
+42
+00:01:47,092 --> 00:01:49,749
+The good news is that funding is still pretty calm.
+
+43
+00:01:50,069 --> 00:01:52,493
+It's near the middle of its range for the past week,
+
+44
+00:01:52,633 --> 00:01:55,796
+so traders aren't overpaying to be long, at least not yet.
+
+45
+00:01:57,117 --> 00:01:58,902
+What about the big institutions?
+
+46
+00:01:59,222 --> 00:02:02,170
+US spot Bitcoin ETFs had a mixed week.
+
+47
+00:02:02,490 --> 00:02:04,968
+They started strong, with three days of inflows,
+
+48
+00:02:05,108 --> 00:02:08,080
+including more than $400 million on Tuesday.
+
+49
+00:02:08,400 --> 00:02:11,101
+But then they ended the week with two days of outflows.
+
+50
+00:02:11,421 --> 00:02:12,272
+Altogether,
+
+51
+00:02:12,412 --> 00:02:16,498
+that's still around $570 million in over the five days.
+
+52
+00:02:16,818 --> 00:02:18,533
+And remember, it's the weekend.
+
+53
+00:02:18,853 --> 00:02:21,450
+US markets are closed, liquidity is thin,
+
+54
+00:02:21,590 --> 00:02:24,461
+and we won't get fresh ETF numbers until Monday.
+
+55
+00:02:25,783 --> 00:02:27,752
+So, here's how I'm thinking about it.
+
+56
+00:02:28,072 --> 00:02:30,025
+The big one is $48,000.
+
+57
+00:02:30,345 --> 00:02:32,527
+If Bitcoin can keep closing above it,
+
+58
+00:02:32,667 --> 00:02:37,500
+the 24-hour high at $48,760 comes back into play,
+
+59
+00:02:37,640 --> 00:02:40,098
+and then the round number at $49,000.
+
+60
+00:02:40,418 --> 00:02:43,055
+On the flip side, if we lose $48,000,
+
+61
+00:02:43,195 --> 00:02:46,104
+this morning's futures-driven push starts to unwind,
+
+62
+00:02:46,244 --> 00:02:51,343
+and that 24-hour low near $47,350 comes back into view.
+
+63
+00:02:52,650 --> 00:02:54,522
+So, two things to keep an eye on.
+
+64
+00:02:54,842 --> 00:02:58,329
+Can Bitcoin keep its hourly closes above $48,000,
+
+65
+00:02:58,469 --> 00:03:01,420
+and will spot buyers finally step in behind the futures?
+
+66
+00:03:01,740 --> 00:03:04,341
+Let me know in the comments which way you think it breaks.
+
+67
+00:03:04,661 --> 00:03:06,997
+As always, this isn't financial advice.
+
+68
+00:03:07,317 --> 00:03:09,955
+Thanks so much for watching, and I'll see you tomorrow!
