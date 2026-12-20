@@ -1,0 +1,263 @@
+1
+00:00:00,350 --> 00:00:03,973
+Hi everyone, and welcome back to Bitcoin Daily by SWC!
+
+2
+00:00:04,293 --> 00:00:06,671
+It's been a quieter, slightly heavier Sunday.
+
+3
+00:00:06,991 --> 00:00:11,808
+Bitcoin's down about 1%, sitting around $46,500,
+
+4
+00:00:11,948 --> 00:00:14,914
+and it's just dipped under $46,000 for the first time
+
+5
+00:00:15,054 --> 00:00:15,754
+today.
+
+6
+00:00:16,074 --> 00:00:17,651
+So can that level hold?
+
+7
+00:00:17,971 --> 00:00:20,541
+Let's dig in, for Sunday 20 December.
+
+8
+00:00:21,850 --> 00:00:23,941
+So, over the last 24 hours,
+
+9
+00:00:24,081 --> 00:00:28,582
+Bitcoin dipped to a low of about $45,950 this morning,
+
+10
+00:00:28,722 --> 00:00:33,491
+and it wicked up to around $47,850 three separate times,
+
+11
+00:00:33,631 --> 00:00:34,895
+but never held it.
+
+12
+00:00:35,215 --> 00:00:37,977
+We're now at about $46,500.
+
+13
+00:00:38,297 --> 00:00:39,519
+And look at this line.
+
+14
+00:00:39,839 --> 00:00:42,893
+$46,000 has caught every dip so far today.
+
+15
+00:00:43,213 --> 00:00:44,427
+That's our support.
+
+16
+00:00:45,750 --> 00:00:47,141
+Now, quick refresher.
+
+17
+00:00:47,461 --> 00:00:49,907
+There are two markets moving Bitcoin's price.
+
+18
+00:00:50,227 --> 00:00:53,162
+Spot, which is people buying real coins, and futures,
+
+19
+00:00:53,302 --> 00:00:54,812
+which are leveraged bets.
+
+20
+00:00:55,132 --> 00:00:57,597
+Spot has been pretty much balanced all day,
+
+21
+00:00:57,737 --> 00:01:00,456
+with a small $25 million of net buying,
+
+22
+00:01:00,595 --> 00:01:02,903
+and it's just slightly negative in the last hour.
+
+23
+00:01:03,223 --> 00:01:04,701
+Futures are the story.
+
+24
+00:01:05,021 --> 00:01:07,486
+They've been net sellers on the bigger timeframes,
+
+25
+00:01:07,626 --> 00:01:10,847
+about $590 million sold over the day,
+
+26
+00:01:10,987 --> 00:01:12,668
+nearly all of it overnight.
+
+27
+00:01:12,988 --> 00:01:16,326
+And remember, spot is only about 16% of all the volume.
+
+28
+00:01:16,646 --> 00:01:18,781
+So this dip was driven by leverage,
+
+29
+00:01:18,921 --> 00:01:21,139
+not by people dumping real coins.
+
+30
+00:01:22,450 --> 00:01:24,144
+Next up, open interest.
+
+31
+00:01:24,464 --> 00:01:27,534
+That's the total value of all the leveraged positions that
+
+32
+00:01:27,674 --> 00:01:28,558
+are open.
+
+33
+00:01:28,878 --> 00:01:32,103
+It's down almost 3% over the day, while price slipped too.
+
+34
+00:01:32,423 --> 00:01:33,845
+When both fall together,
+
+35
+00:01:33,985 --> 00:01:36,263
+that usually means longs are closing out.
+
+36
+00:01:36,583 --> 00:01:38,780
+But for the last four hours, it's gone flat,
+
+37
+00:01:38,920 --> 00:01:40,864
+so that unwind has paused for now.
+
+38
+00:01:41,184 --> 00:01:42,223
+Funding, though,
+
+39
+00:01:42,363 --> 00:01:44,540
+is still near the top of its weekly range,
+
+40
+00:01:44,680 --> 00:01:47,429
+so the traders who are left are still paying up to stay
+
+41
+00:01:47,569 --> 00:01:48,557
+long.
+
+42
+00:01:49,883 --> 00:01:51,668
+What about the big institutions?
+
+43
+00:01:51,988 --> 00:01:52,655
+Well,
+
+44
+00:01:52,795 --> 00:01:56,912
+US spot Bitcoin ETFs saw outflows from Monday to Thursday
+
+45
+00:01:57,052 --> 00:01:58,015
+last week,
+
+46
+00:01:58,155 --> 00:02:01,662
+before a small inflow of about $13 million on Friday.
+
+47
+00:02:01,982 --> 00:02:03,408
+Over the five sessions,
+
+48
+00:02:03,548 --> 00:02:06,233
+that's still around $900 million out.
+
+49
+00:02:06,553 --> 00:02:08,402
+And a heads up, it's Christmas week.
+
+50
+00:02:08,722 --> 00:02:12,040
+US markets close early on Thursday and are shut on Friday,
+
+51
+00:02:12,180 --> 00:02:13,901
+so liquidity could get thin.
+
+52
+00:02:15,217 --> 00:02:17,186
+So, here's how I'm thinking about it.
+
+53
+00:02:17,506 --> 00:02:19,564
+The big one is $46,000.
+
+54
+00:02:19,884 --> 00:02:22,866
+If Bitcoin can push back above $47,000,
+
+55
+00:02:23,006 --> 00:02:25,156
+where it hasn't closed an hour since two A M,
+
+56
+00:02:25,296 --> 00:02:29,641
+that opens the way to $47,300, the best close of the day.
+
+57
+00:02:29,961 --> 00:02:33,820
+On the flip side, if $46,000 gives way on a closing basis,
+
+58
+00:02:33,960 --> 00:02:36,439
+the next round number is $45,000.
+
+59
+00:02:37,750 --> 00:02:39,622
+So, two things to keep an eye on.
+
+60
+00:02:39,942 --> 00:02:42,621
+Does $46,000 hold on an hourly close,
+
+61
+00:02:42,761 --> 00:02:44,398
+and do spot buyers step in,
+
+62
+00:02:44,538 --> 00:02:46,661
+or do futures keep leaning on price?
+
+63
+00:02:46,981 --> 00:02:48,994
+Let me know in the comments what you think.
+
+64
+00:02:49,314 --> 00:02:51,650
+As always, this isn't financial advice.
+
+65
+00:02:51,970 --> 00:02:54,590
+Thanks so much for watching, enjoy your Sunday,
+
+66
+00:02:54,730 --> 00:02:56,120
+and I'll see you tomorrow!
