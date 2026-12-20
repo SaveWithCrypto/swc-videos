@@ -49,7 +49,7 @@ def s_chart(cv, t):
     bg(cv)
     text(cv, S.get("chart_title", "The last 24 hours"), 60, 330, 64, "black", WHITE, ep(t, 0.1, 0.6))
     hr = D["hourly"]; vals = [D["start_price"]] + [h[1] for h in hr]
-    lo = min(vals) * 0.997; hi = max(max(vals), D["level"]) * 1.002
+    lo = min(min(vals), D["level"]) * 0.997; hi = max(max(vals), D["level"]) * 1.002
     X0, Y0, CW, CH = 80, 400, 920, 560
     rrect(cv, 40, 370, 1000, 640, 32, PANEL, ep(t, 0.1, 0.6))
     R.draw_line(cv, R.chart_pts(X0, Y0, CW, CH, vals, lo, hi), ep(t, 0.4, 3.5), ORANGE, 8, Y0 + CH)
