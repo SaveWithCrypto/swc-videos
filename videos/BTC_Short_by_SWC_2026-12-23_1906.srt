@@ -1,0 +1,55 @@
+1
+00:00:00,300 --> 00:00:01,807
+Quick Bitcoin update!
+
+2
+00:00:02,127 --> 00:00:06,068
+It's around $47,200, up 4% on the day,
+
+3
+00:00:06,208 --> 00:00:08,640
+but there's a catch: futures are doing the buying,
+
+4
+00:00:08,780 --> 00:00:10,058
+and spot is selling.
+
+5
+00:00:11,167 --> 00:00:15,199
+Futures traders are net buyers of $1.5 billion over twenty
+
+6
+00:00:15,338 --> 00:00:16,353
+four hours,
+
+7
+00:00:16,493 --> 00:00:18,766
+and open interest is up 5%.
+
+8
+00:00:19,086 --> 00:00:22,300
+But spot buyers are only 46% over four hours,
+
+9
+00:00:22,440 --> 00:00:26,281
+and price has stalled at $47,800 five times today.
+
+10
+00:00:27,400 --> 00:00:30,134
+So $47,800 is the line.
+
+11
+00:00:30,454 --> 00:00:34,199
+An hourly close above it puts $48,750 in view.
+
+12
+00:00:34,519 --> 00:00:38,787
+Lose $46,500, and $45,000 comes back.
+
+13
+00:00:39,107 --> 00:00:42,102
+Full breakdown every morning on SWC Trading.
+
+14
+00:00:42,422 --> 00:00:43,964
+Not financial advice!
