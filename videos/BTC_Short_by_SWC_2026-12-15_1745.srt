@@ -1,0 +1,51 @@
+1
+00:00:00,300 --> 00:00:01,807
+Quick Bitcoin update!
+
+2
+00:00:02,127 --> 00:00:05,828
+It's $44,800, down nearly 4% on the day,
+
+3
+00:00:05,968 --> 00:00:08,357
+and it's slipped back under $45,000.
+
+4
+00:00:09,467 --> 00:00:12,039
+It got back above $45,000 at midday,
+
+5
+00:00:12,179 --> 00:00:16,295
+and closed an hour at $45,900, but it's faded since.
+
+6
+00:00:16,615 --> 00:00:20,824
+Futures traders sold about $450 million in four hours,
+
+7
+00:00:20,964 --> 00:00:24,062
+open interest fell over 2% as longs closed,
+
+8
+00:00:24,202 --> 00:00:26,461
+and funding is at its highest of the week.
+
+9
+00:00:27,567 --> 00:00:30,030
+So $45,000 is the line again.
+
+10
+00:00:30,350 --> 00:00:33,855
+Close back above it, and $45,900 is next.
+
+11
+00:00:34,175 --> 00:00:39,099
+Lose $44,000, and the $43,200 low comes back into view.
+
+12
+00:00:39,419 --> 00:00:42,414
+Full breakdown every morning on SWC Trading.
+
+13
+00:00:42,734 --> 00:00:44,276
+Not financial advice!

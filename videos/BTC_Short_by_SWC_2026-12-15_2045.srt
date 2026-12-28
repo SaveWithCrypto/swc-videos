@@ -1,0 +1,51 @@
+1
+00:00:00,300 --> 00:00:01,807
+Quick Bitcoin update!
+
+2
+00:00:02,127 --> 00:00:06,107
+It's $45,500, down about 3% on the day,
+
+3
+00:00:06,247 --> 00:00:09,150
+but it's climbed back above $45,000 this evening.
+
+4
+00:00:10,267 --> 00:00:13,696
+The last two hourly closes are back above $45,000.
+
+5
+00:00:14,016 --> 00:00:15,982
+But this bounce is mostly futures.
+
+6
+00:00:16,302 --> 00:00:19,648
+They bought about $480 million in four hours,
+
+7
+00:00:19,788 --> 00:00:22,183
+while spot was a net seller over the last hour,
+
+8
+00:00:22,323 --> 00:00:24,582
+and funding is at its highest of the week.
+
+9
+00:00:25,700 --> 00:00:27,929
+So $46,000 is the ceiling.
+
+10
+00:00:28,249 --> 00:00:32,009
+Close an hour above it, and $46,400 is next.
+
+11
+00:00:32,329 --> 00:00:36,461
+Lose $45,000, and $44,000 comes back into view.
+
+12
+00:00:36,781 --> 00:00:39,776
+Full breakdown every morning on SWC Trading.
+
+13
+00:00:40,096 --> 00:00:41,638
+Not financial advice!
