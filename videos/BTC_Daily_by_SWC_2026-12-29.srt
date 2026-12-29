@@ -1,0 +1,259 @@
+1
+00:00:00,350 --> 00:00:03,973
+Hi everyone, and welcome back to Bitcoin Daily by SWC!
+
+2
+00:00:04,293 --> 00:00:09,848
+Bitcoin's up about 2% on the day, sitting around $49,150.
+
+3
+00:00:10,168 --> 00:00:13,115
+But twice in the last day it's reached for $50,000,
+
+4
+00:00:13,255 --> 00:00:15,010
+and twice it's been turned away.
+
+5
+00:00:15,330 --> 00:00:18,756
+So let's dig into why, for Tuesday 29 December.
+
+6
+00:00:20,083 --> 00:00:22,174
+So, over the last 24 hours,
+
+7
+00:00:22,314 --> 00:00:24,825
+Bitcoin's low was about $48,000,
+
+8
+00:00:24,965 --> 00:00:27,900
+and it spiked to within a whisker of $50,000, twice,
+
+9
+00:00:28,040 --> 00:00:29,862
+overnight and again this morning.
+
+10
+00:00:30,182 --> 00:00:33,699
+Right now it's back around $49,150.
+
+11
+00:00:34,019 --> 00:00:35,241
+And look at this line.
+
+12
+00:00:35,561 --> 00:00:39,903
+Not a single hourly close above $49,150 all day,
+
+13
+00:00:40,043 --> 00:00:41,726
+let alone $50,000.
+
+14
+00:00:42,046 --> 00:00:43,131
+That's our ceiling.
+
+15
+00:00:44,450 --> 00:00:45,841
+Now, quick refresher.
+
+16
+00:00:46,161 --> 00:00:48,607
+There are two markets moving Bitcoin's price.
+
+17
+00:00:48,927 --> 00:00:51,862
+Spot, which is people buying real coins, and futures,
+
+18
+00:00:52,002 --> 00:00:53,512
+which are leveraged bets.
+
+19
+00:00:53,832 --> 00:00:55,704
+Spot has been pretty balanced,
+
+20
+00:00:55,844 --> 00:00:57,719
+with a small net buy over the day,
+
+21
+00:00:57,859 --> 00:01:00,586
+and it's barely joined in on this last hour's bounce.
+
+22
+00:01:00,906 --> 00:01:02,804
+Futures are doing the heavy lifting,
+
+23
+00:01:02,944 --> 00:01:07,178
+with about $136 million of net buying in the last hour
+
+24
+00:01:07,318 --> 00:01:08,038
+alone,
+
+25
+00:01:08,178 --> 00:01:09,983
+after heavy selling overnight.
+
+26
+00:01:10,303 --> 00:01:11,531
+Over the full day,
+
+27
+00:01:11,671 --> 00:01:15,477
+futures are about $326 million net buyers.
+
+28
+00:01:15,797 --> 00:01:18,840
+And spot is only around 16% of all the volume,
+
+29
+00:01:18,980 --> 00:01:21,406
+so leverage is doing a lot of the steering.
+
+30
+00:01:22,717 --> 00:01:24,411
+Next up, open interest.
+
+31
+00:01:24,731 --> 00:01:27,801
+That's the total value of all the leveraged positions that
+
+32
+00:01:27,941 --> 00:01:28,825
+are open.
+
+33
+00:01:29,145 --> 00:01:31,192
+Even though price is up 2%,
+
+34
+00:01:31,332 --> 00:01:33,717
+open interest is actually down slightly,
+
+35
+00:01:33,857 --> 00:01:36,214
+about 0.4% over the day.
+
+36
+00:01:36,534 --> 00:01:39,277
+Price up while open interest dips usually means some
+
+37
+00:01:39,417 --> 00:01:40,665
+shorts are closing,
+
+38
+00:01:40,805 --> 00:01:43,006
+rather than lots of new bets piling in.
+
+39
+00:01:43,326 --> 00:01:46,169
+And funding is near the very bottom of its range for the
+
+40
+00:01:46,309 --> 00:01:47,001
+week,
+
+41
+00:01:47,141 --> 00:01:49,782
+so traders really aren't keen to pay up for longs.
+
+42
+00:01:51,117 --> 00:01:52,902
+What about the big institutions?
+
+43
+00:01:53,222 --> 00:01:53,889
+Well,
+
+44
+00:01:54,029 --> 00:01:57,593
+US spot Bitcoin ETFs have now had three sessions of
+
+45
+00:01:57,733 --> 00:01:59,064
+inflows in a row,
+
+46
+00:01:59,204 --> 00:02:02,035
+about $450 million in total,
+
+47
+00:02:02,175 --> 00:02:04,505
+with BlackRock's IBIT leading on Monday.
+
+48
+00:02:04,825 --> 00:02:06,301
+And a heads up for the week.
+
+49
+00:02:06,621 --> 00:02:08,824
+The Fed's meeting minutes land on Wednesday,
+
+50
+00:02:08,964 --> 00:02:11,885
+and US markets are shut on Friday for New Year's Day,
+
+51
+00:02:12,025 --> 00:02:13,698
+so trading could stay thin.
+
+52
+00:02:15,017 --> 00:02:16,986
+So, here's how I'm thinking about it.
+
+53
+00:02:17,306 --> 00:02:19,037
+The big one is $50,000.
+
+54
+00:02:19,357 --> 00:02:21,913
+If Bitcoin can actually close an hour above it,
+
+55
+00:02:22,053 --> 00:02:24,443
+the next marks are $50,500,
+
+56
+00:02:24,583 --> 00:02:27,537
+and then Sunday's high near $51,100.
+
+57
+00:02:27,857 --> 00:02:30,493
+On the flip side, if we lose $48,000,
+
+58
+00:02:30,633 --> 00:02:32,602
+that's below the 24-hour low,
+
+59
+00:02:32,742 --> 00:02:34,832
+and this bounce starts to lose its footing.
+
+60
+00:02:36,150 --> 00:02:38,022
+So, two things to keep an eye on.
+
+61
+00:02:38,342 --> 00:02:41,360
+Can we finally get an hourly close above $50,000,
+
+62
+00:02:41,500 --> 00:02:44,084
+and will spot buyers join this futures-led bounce?
+
+63
+00:02:44,404 --> 00:02:47,005
+Let me know in the comments which way you think it breaks.
+
+64
+00:02:47,325 --> 00:02:49,661
+As always, this isn't financial advice.
+
+65
+00:02:49,981 --> 00:02:52,618
+Thanks so much for watching, and I'll see you tomorrow!
