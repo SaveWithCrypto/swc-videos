@@ -1,0 +1,259 @@
+1
+00:00:00,350 --> 00:00:03,973
+Hi everyone, and welcome back to Bitcoin Daily by SWC!
+
+2
+00:00:04,293 --> 00:00:06,148
+It's been a heavier day for Bitcoin,
+
+3
+00:00:06,288 --> 00:00:10,755
+down almost 3% and sitting around $47,300.
+
+4
+00:00:11,075 --> 00:00:13,782
+One level has caught it again and again overnight.
+
+5
+00:00:14,102 --> 00:00:15,245
+So can it hold?
+
+6
+00:00:15,565 --> 00:00:18,160
+Let's dig in, for Monday 14 December.
+
+7
+00:00:19,483 --> 00:00:21,574
+So, over the last 24 hours,
+
+8
+00:00:21,714 --> 00:00:25,035
+Bitcoin dipped to a low of about $47,100,
+
+9
+00:00:25,175 --> 00:00:28,138
+after a brief spike up to $49,100.
+
+10
+00:00:28,458 --> 00:00:31,254
+It's now at about $47,300.
+
+11
+00:00:31,574 --> 00:00:32,795
+And look at this line.
+
+12
+00:00:33,116 --> 00:00:34,975
+Four separate hours overnight,
+
+13
+00:00:35,115 --> 00:00:38,667
+the low stopped within about a hundred dollars of $47,000.
+
+14
+00:00:38,987 --> 00:00:40,056
+That's our floor.
+
+15
+00:00:41,383 --> 00:00:42,774
+Now, quick refresher.
+
+16
+00:00:43,094 --> 00:00:45,540
+There are two markets moving Bitcoin's price.
+
+17
+00:00:45,860 --> 00:00:48,795
+Spot, which is people buying real coins, and futures,
+
+18
+00:00:48,935 --> 00:00:50,445
+which are leveraged bets.
+
+19
+00:00:50,765 --> 00:00:51,990
+This time,
+
+20
+00:00:52,130 --> 00:00:54,956
+spot sellers have the upper hand on every timeframe,
+
+21
+00:00:55,096 --> 00:00:58,540
+about $280 million of net selling over the day.
+
+22
+00:00:58,860 --> 00:01:00,809
+And futures are leaning the same way,
+
+23
+00:01:00,949 --> 00:01:03,135
+with sellers ahead on every window too.
+
+24
+00:01:03,455 --> 00:01:04,683
+Over the full day,
+
+25
+00:01:04,823 --> 00:01:08,092
+that's around $1.3 billion of net futures selling.
+
+26
+00:01:08,412 --> 00:01:10,983
+And spot is about 16% of all volume,
+
+27
+00:01:11,123 --> 00:01:12,686
+a touch higher than usual,
+
+28
+00:01:12,826 --> 00:01:15,177
+so this move has real coins behind it.
+
+29
+00:01:16,483 --> 00:01:18,177
+Next up, open interest.
+
+30
+00:01:18,497 --> 00:01:21,567
+That's the total value of all the leveraged positions that
+
+31
+00:01:21,707 --> 00:01:22,591
+are open.
+
+32
+00:01:22,911 --> 00:01:25,500
+It's down about 3.5% over the day,
+
+33
+00:01:25,640 --> 00:01:27,000
+while the price fell too.
+
+34
+00:01:27,320 --> 00:01:28,775
+When both drop together,
+
+35
+00:01:28,915 --> 00:01:31,192
+that usually means longs are closing out.
+
+36
+00:01:31,512 --> 00:01:33,877
+Over the last four hours, though, it's gone flat.
+
+37
+00:01:34,197 --> 00:01:36,405
+And funding is only slightly positive,
+
+38
+00:01:36,545 --> 00:01:38,788
+sitting in the middle of its range for the week.
+
+39
+00:01:40,117 --> 00:01:41,902
+What about the big institutions?
+
+40
+00:01:42,222 --> 00:01:45,928
+Well, US spot Bitcoin ETFs started last week strongly,
+
+41
+00:01:46,068 --> 00:01:47,703
+with three days of inflows,
+
+42
+00:01:47,843 --> 00:01:50,746
+including over $400 million on Tuesday.
+
+43
+00:01:51,066 --> 00:01:53,524
+But Thursday and Friday flipped to outflows.
+
+44
+00:01:53,844 --> 00:01:55,178
+Overall,
+
+45
+00:01:55,318 --> 00:01:59,454
+that still adds up to about $570 million of net inflows
+
+46
+00:01:59,594 --> 00:02:01,033
+across five sessions.
+
+47
+00:02:01,353 --> 00:02:02,305
+And remember,
+
+48
+00:02:02,445 --> 00:02:05,315
+the Fed raised rates by a quarter of a percent last
+
+49
+00:02:05,455 --> 00:02:06,592
+Wednesday,
+
+50
+00:02:06,732 --> 00:02:08,585
+and the buying has faded since then.
+
+51
+00:02:09,917 --> 00:02:11,886
+So, here's how I'm thinking about it.
+
+52
+00:02:12,206 --> 00:02:14,333
+The big one is $47,000.
+
+53
+00:02:14,653 --> 00:02:17,333
+If buyers can push back above $48,000,
+
+54
+00:02:17,473 --> 00:02:19,998
+where we haven't had an hourly close since ten o'clock
+
+55
+00:02:20,138 --> 00:02:20,990
+yesterday,
+
+56
+00:02:21,130 --> 00:02:25,844
+that opens the way back to the 24-hour high near $49,100.
+
+57
+00:02:26,164 --> 00:02:29,632
+On the flip side, if $47,000 finally gives way,
+
+58
+00:02:29,772 --> 00:02:32,453
+the next round number below is $46,000.
+
+59
+00:02:33,783 --> 00:02:35,655
+So, two things to keep an eye on.
+
+60
+00:02:35,975 --> 00:02:38,560
+Does $47,000 hold for a fifth time,
+
+61
+00:02:38,700 --> 00:02:40,853
+and do those spot sellers start to ease off?
+
+62
+00:02:41,173 --> 00:02:43,605
+Let me know in the comments whether you think the floor
+
+63
+00:02:43,745 --> 00:02:44,693
+holds.
+
+64
+00:02:45,013 --> 00:02:47,349
+As always, this isn't financial advice.
+
+65
+00:02:47,669 --> 00:02:50,306
+Thanks so much for watching, and I'll see you tomorrow!

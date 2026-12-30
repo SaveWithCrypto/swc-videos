@@ -1,0 +1,239 @@
+1
+00:00:00,350 --> 00:00:03,973
+Hi everyone, and welcome back to Bitcoin Daily by SWC!
+
+2
+00:00:04,293 --> 00:00:05,361
+What a Sunday.
+
+3
+00:00:05,681 --> 00:00:08,475
+Bitcoin dropped to around $58,000 this morning,
+
+4
+00:00:08,615 --> 00:00:11,388
+and it's just spiked all the way up to $61,000.
+
+5
+00:00:11,708 --> 00:00:14,033
+But is this a real move, or just a squeeze?
+
+6
+00:00:14,353 --> 00:00:17,072
+Let's dig in, for Sunday 29 November.
+
+7
+00:00:18,383 --> 00:00:20,474
+So, over the last 24 hours,
+
+8
+00:00:20,614 --> 00:00:24,429
+Bitcoin hit a low of $58,050 at around eleven this
+
+9
+00:00:24,569 --> 00:00:25,309
+morning.
+
+10
+00:00:25,629 --> 00:00:28,828
+Since then it's climbed steadily, back above $60,000,
+
+11
+00:00:28,968 --> 00:00:32,710
+and in the last hour it briefly touched $61,072.
+
+12
+00:00:33,030 --> 00:00:35,721
+It's now sitting around $60,500.
+
+13
+00:00:36,041 --> 00:00:38,949
+That $60,000 level is the one to keep an eye on.
+
+14
+00:00:40,283 --> 00:00:41,674
+Now, quick refresher.
+
+15
+00:00:41,994 --> 00:00:44,440
+There are two markets moving Bitcoin's price.
+
+16
+00:00:44,760 --> 00:00:47,695
+Spot, which is people buying real coins, and futures,
+
+17
+00:00:47,835 --> 00:00:49,345
+which are leveraged bets.
+
+18
+00:00:49,665 --> 00:00:52,458
+Over the day, spot buyers have been slightly in charge,
+
+19
+00:00:52,598 --> 00:00:55,485
+about $170 million of net buying.
+
+20
+00:00:55,805 --> 00:00:58,340
+But in the last hour, spot is basically flat.
+
+21
+00:00:58,660 --> 00:01:00,929
+Futures, on the other hand, have piled in,
+
+22
+00:01:01,069 --> 00:01:05,233
+with around $350 million of net buying in the last hour
+
+23
+00:01:05,373 --> 00:01:06,073
+alone.
+
+24
+00:01:06,393 --> 00:01:09,700
+And remember, spot is only about 15% of all the volume.
+
+25
+00:01:10,020 --> 00:01:12,289
+So right now, futures are doing the lifting.
+
+26
+00:01:13,617 --> 00:01:15,541
+Here's the really interesting bit.
+
+27
+00:01:15,861 --> 00:01:17,064
+Open interest,
+
+28
+00:01:17,204 --> 00:01:19,923
+the total value of open leveraged positions,
+
+29
+00:01:20,063 --> 00:01:22,805
+has actually dipped slightly over the last four hours,
+
+30
+00:01:22,945 --> 00:01:24,403
+even as price jumped.
+
+31
+00:01:24,723 --> 00:01:27,163
+When price rises and open interest falls,
+
+32
+00:01:27,303 --> 00:01:29,692
+that usually means short sellers are closing their
+
+33
+00:01:29,832 --> 00:01:30,719
+positions.
+
+34
+00:01:31,039 --> 00:01:32,871
+In other words, a short squeeze.
+
+35
+00:01:33,191 --> 00:01:36,020
+And funding has jumped up to near the top of its 7-day
+
+36
+00:01:36,160 --> 00:01:36,803
+range,
+
+37
+00:01:36,943 --> 00:01:39,126
+so traders are suddenly keen to be long.
+
+38
+00:01:40,450 --> 00:01:42,235
+What about the big institutions?
+
+39
+00:01:42,555 --> 00:01:46,730
+The last five reported sessions for US spot Bitcoin ETFs
+
+40
+00:01:46,870 --> 00:01:48,167
+were all outflows,
+
+41
+00:01:48,307 --> 00:01:50,406
+more than $1.8 billion,
+
+42
+00:01:50,546 --> 00:01:53,196
+and the numbers for Wednesday and Friday still aren't in
+
+43
+00:01:53,336 --> 00:01:54,565
+after Thanksgiving.
+
+44
+00:01:54,885 --> 00:01:56,892
+US markets reopen tomorrow,
+
+45
+00:01:57,032 --> 00:02:00,147
+so that first full session of ETF flows could be a big
+
+46
+00:02:00,287 --> 00:02:01,026
+tell.
+
+47
+00:02:02,350 --> 00:02:04,319
+So, here's how I'm thinking about it.
+
+48
+00:02:04,639 --> 00:02:06,640
+$60,000 is the line now.
+
+49
+00:02:06,960 --> 00:02:08,631
+If Bitcoin holds above it,
+
+50
+00:02:08,771 --> 00:02:11,338
+and can close an hour above $61,000,
+
+51
+00:02:11,478 --> 00:02:15,112
+today's high at $61,100 is the next test.
+
+52
+00:02:15,432 --> 00:02:19,410
+But if we lose $60,000, then $59,000 comes back first,
+
+53
+00:02:19,550 --> 00:02:22,219
+and then this morning's low near $58,000.
+
+54
+00:02:23,550 --> 00:02:25,062
+So, two things to watch.
+
+55
+00:02:25,382 --> 00:02:27,697
+Can Bitcoin hold above $60,000,
+
+56
+00:02:27,837 --> 00:02:29,861
+and will spot buyers join the squeeze?
+
+57
+00:02:30,181 --> 00:02:32,605
+Let me know in the comments whether you think this is a
+
+58
+00:02:32,745 --> 00:02:34,671
+squeeze or a real breakout.
+
+59
+00:02:34,991 --> 00:02:37,327
+As always, this isn't financial advice.
+
+60
+00:02:37,647 --> 00:02:40,285
+Thanks so much for watching, and I'll see you tomorrow!
