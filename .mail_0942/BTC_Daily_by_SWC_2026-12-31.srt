@@ -1,0 +1,231 @@
+1
+00:00:00,350 --> 00:00:03,973
+Hi everyone, and welcome back to Bitcoin Daily by SWC!
+
+2
+00:00:04,293 --> 00:00:06,575
+Bitcoin finally broke out overnight,
+
+3
+00:00:06,715 --> 00:00:10,881
+up almost 5% and sitting around $50,800.
+
+4
+00:00:11,201 --> 00:00:13,610
+But who's actually doing the buying, and can it stick?
+
+5
+00:00:13,930 --> 00:00:17,822
+Let's dig in, for Thursday 31 December, New Year's Eve.
+
+6
+00:00:19,150 --> 00:00:21,241
+So, over the last 24 hours,
+
+7
+00:00:21,381 --> 00:00:24,713
+Bitcoin bounced from a low of about $48,100,
+
+8
+00:00:24,853 --> 00:00:28,665
+and spiked as high as $51,900 in the early hours.
+
+9
+00:00:28,985 --> 00:00:31,039
+Since then it's been going sideways.
+
+10
+00:00:31,359 --> 00:00:32,581
+And look at this line.
+
+11
+00:00:32,901 --> 00:00:36,717
+There hasn't been a single hourly close above $51,500.
+
+12
+00:00:37,037 --> 00:00:38,314
+That's our new ceiling.
+
+13
+00:00:39,650 --> 00:00:41,041
+Now, quick refresher.
+
+14
+00:00:41,361 --> 00:00:43,400
+There are two markets moving Bitcoin.
+
+15
+00:00:43,720 --> 00:00:46,439
+Spot, where people buy real coins, and futures,
+
+16
+00:00:46,579 --> 00:00:48,089
+which are leveraged bets.
+
+17
+00:00:48,409 --> 00:00:51,171
+Over the day, spot has actually been a small net seller,
+
+18
+00:00:51,310 --> 00:00:54,563
+about $59 million, and it's flat in the last hour.
+
+19
+00:00:54,883 --> 00:00:56,541
+Futures are a different story.
+
+20
+00:00:56,861 --> 00:00:58,901
+They did the heavy lifting on the way up,
+
+21
+00:00:59,041 --> 00:01:03,234
+with around $127 million of net buying over the day.
+
+22
+00:01:03,554 --> 00:01:06,538
+And with spot only about 16% of all the volume,
+
+23
+00:01:06,678 --> 00:01:09,021
+leverage is firmly in the driving seat.
+
+24
+00:01:10,350 --> 00:01:12,044
+Next up, open interest.
+
+25
+00:01:12,364 --> 00:01:15,434
+That's the total value of all the leveraged positions that
+
+26
+00:01:15,574 --> 00:01:16,458
+are open.
+
+27
+00:01:16,778 --> 00:01:21,201
+It jumped about 8% in a day, to around $13.6 billion.
+
+28
+00:01:21,521 --> 00:01:24,538
+Price up and open interest up means fresh positions
+
+29
+00:01:24,678 --> 00:01:25,465
+opening,
+
+30
+00:01:25,605 --> 00:01:27,982
+so this rally was fuelled by new leverage.
+
+31
+00:01:28,302 --> 00:01:29,844
+In the last four hours, though,
+
+32
+00:01:29,984 --> 00:01:32,008
+that build-up has slowed right down.
+
+33
+00:01:32,328 --> 00:01:34,917
+And funding is near the top of its weekly range,
+
+34
+00:01:35,057 --> 00:01:37,015
+so longs are paying up to stay in.
+
+35
+00:01:38,350 --> 00:01:40,135
+What about the big institutions?
+
+36
+00:01:40,455 --> 00:01:44,696
+US spot Bitcoin ETFs took in about $53 million on
+
+37
+00:01:44,836 --> 00:01:45,973
+Wednesday,
+
+38
+00:01:46,113 --> 00:01:49,374
+led by Fidelity, after a small outflow the day before.
+
+39
+00:01:49,694 --> 00:01:53,570
+That's roughly $490 million in across the last five
+
+40
+00:01:53,711 --> 00:01:54,506
+sessions.
+
+41
+00:01:54,826 --> 00:01:56,141
+Just a heads up, though.
+
+42
+00:01:56,461 --> 00:01:59,588
+It's New Year's Eve, US stock markets are closed tomorrow,
+
+43
+00:01:59,728 --> 00:02:03,174
+and holiday liquidity is thin, which can exaggerate moves.
+
+44
+00:02:04,483 --> 00:02:06,452
+So, here's how I'm thinking about it.
+
+45
+00:02:06,772 --> 00:02:09,176
+The big one is $51,500.
+
+46
+00:02:09,496 --> 00:02:11,724
+If Bitcoin can close an hour above it,
+
+47
+00:02:11,864 --> 00:02:17,190
+that puts the 24-hour high near $51,900, and then $52,000,
+
+48
+00:02:17,330 --> 00:02:18,317
+in view.
+
+49
+00:02:18,637 --> 00:02:20,979
+On the flip side, if we lose $50,000,
+
+50
+00:02:21,119 --> 00:02:23,448
+the breakout starts to look like a fakeout,
+
+51
+00:02:23,588 --> 00:02:26,899
+and the old $49,000 ceiling comes back into the picture.
+
+52
+00:02:28,217 --> 00:02:30,089
+So, two things to keep an eye on.
+
+53
+00:02:30,409 --> 00:02:33,654
+Can we get an hourly close above $51,500,
+
+54
+00:02:33,794 --> 00:02:36,517
+and will spot buyers finally join the futures rally?
+
+55
+00:02:36,837 --> 00:02:39,410
+Let me know in the comments, breakout or fakeout?
+
+56
+00:02:39,730 --> 00:02:42,066
+As always, this isn't financial advice.
+
+57
+00:02:42,386 --> 00:02:45,388
+Thanks so much for watching, have a very happy New Year,
+
+58
+00:02:45,528 --> 00:02:46,917
+and I'll see you tomorrow!
