@@ -1,0 +1,247 @@
+1
+00:00:00,350 --> 00:00:03,973
+Hi everyone, and welcome back to Bitcoin Daily by SWC!
+
+2
+00:00:04,293 --> 00:00:06,183
+This is a special evening edition,
+
+3
+00:00:06,323 --> 00:00:08,189
+because Bitcoin's had a big day.
+
+4
+00:00:08,509 --> 00:00:12,899
+It's up almost 5%, sitting around $45,900.
+
+5
+00:00:13,219 --> 00:00:15,079
+But is this bounce built to last?
+
+6
+00:00:15,399 --> 00:00:18,193
+Let's dig in, for Thursday 17 December.
+
+7
+00:00:19,517 --> 00:00:21,608
+So, over the last 24 hours,
+
+8
+00:00:21,748 --> 00:00:25,117
+Bitcoin bounced from a low of about $42,500,
+
+9
+00:00:25,257 --> 00:00:28,157
+and pushed up as high as $46,500.
+
+10
+00:00:28,477 --> 00:00:31,307
+And it's now sitting at $45,900.
+
+11
+00:00:31,627 --> 00:00:32,896
+But look at this line.
+
+12
+00:00:33,216 --> 00:00:37,330
+The best hourly close all day was $46,215,
+
+13
+00:00:37,470 --> 00:00:39,205
+and nothing's beaten it since.
+
+14
+00:00:39,525 --> 00:00:40,610
+That's our ceiling.
+
+15
+00:00:41,917 --> 00:00:43,308
+Now, quick refresher.
+
+16
+00:00:43,628 --> 00:00:45,881
+Spot is people buying real coins,
+
+17
+00:00:46,021 --> 00:00:47,977
+and futures are leveraged bets.
+
+18
+00:00:48,297 --> 00:00:50,596
+And today, spot buyers have been in charge,
+
+19
+00:00:50,736 --> 00:00:54,035
+with around $400 million of net buying over the day.
+
+20
+00:00:54,355 --> 00:00:55,655
+That's a healthy sign.
+
+21
+00:00:55,975 --> 00:00:57,109
+Futures, though,
+
+22
+00:00:57,249 --> 00:00:59,605
+have been net sellers over the last four hours,
+
+23
+00:00:59,745 --> 00:01:02,071
+around $290 million,
+
+24
+00:01:02,211 --> 00:01:04,955
+even if they're just about positive over the full day,
+
+25
+00:01:05,094 --> 00:01:07,202
+at roughly $250 million.
+
+26
+00:01:07,522 --> 00:01:10,861
+And remember, spot is only about 16% of all the volume.
+
+27
+00:01:12,183 --> 00:01:13,877
+Next up, open interest.
+
+28
+00:01:14,197 --> 00:01:16,905
+That's the total value of all the open leveraged
+
+29
+00:01:17,045 --> 00:01:17,932
+positions.
+
+30
+00:01:18,252 --> 00:01:19,839
+And here's what's interesting.
+
+31
+00:01:20,159 --> 00:01:22,128
+Price is up nearly 5%,
+
+32
+00:01:22,268 --> 00:01:24,517
+but open interest is basically flat,
+
+33
+00:01:24,657 --> 00:01:26,963
+down 0.3% over the day,
+
+34
+00:01:27,103 --> 00:01:29,772
+and down almost 2% in the last four hours.
+
+35
+00:01:30,092 --> 00:01:32,833
+So this rally isn't being driven by fresh leverage.
+
+36
+00:01:33,153 --> 00:01:35,478
+It looks more like short sellers closing out,
+
+37
+00:01:35,618 --> 00:01:37,136
+plus real spot buying.
+
+38
+00:01:37,456 --> 00:01:40,058
+Funding's sitting in the middle of its weekly range,
+
+39
+00:01:40,198 --> 00:01:42,088
+so nobody's overheating yet.
+
+40
+00:01:43,417 --> 00:01:45,202
+What about the big institutions?
+
+41
+00:01:45,522 --> 00:01:46,189
+Well,
+
+42
+00:01:46,329 --> 00:01:49,935
+US spot Bitcoin ETFs have now had five sessions in a row
+
+43
+00:01:50,075 --> 00:01:51,078
+of outflows,
+
+44
+00:01:51,218 --> 00:01:55,293
+about $1.06 billion in total since 10 December.
+
+45
+00:01:55,613 --> 00:01:57,493
+And today's numbers aren't in yet.
+
+46
+00:01:57,813 --> 00:02:00,894
+So the bounce has come without the ETFs joining in,
+
+47
+00:02:01,034 --> 00:02:02,227
+at least so far.
+
+48
+00:02:03,550 --> 00:02:05,519
+So, here's how I'm thinking about it.
+
+49
+00:02:05,839 --> 00:02:08,256
+The big one is $46,200.
+
+50
+00:02:08,576 --> 00:02:10,804
+If Bitcoin can close an hour above it,
+
+51
+00:02:10,944 --> 00:02:15,030
+that opens the door to the 24-hour high at $46,500,
+
+52
+00:02:15,170 --> 00:02:17,019
+and then $47,000.
+
+53
+00:02:17,339 --> 00:02:18,481
+On the flip side,
+
+54
+00:02:18,621 --> 00:02:23,498
+every hourly close since 11am has held above $45,400.
+
+55
+00:02:23,818 --> 00:02:27,280
+Lose that, and the $45,000 round number comes into play,
+
+56
+00:02:27,420 --> 00:02:31,454
+with the 24-hour low near $42,500 further down.
+
+57
+00:02:32,783 --> 00:02:34,655
+So, two things to keep an eye on.
+
+58
+00:02:34,975 --> 00:02:38,197
+Can we get an hourly close above $46,200,
+
+59
+00:02:38,337 --> 00:02:40,982
+and do those ETF outflows finally stop?
+
+60
+00:02:41,302 --> 00:02:43,904
+Let me know in the comments which way you think it breaks.
+
+61
+00:02:44,224 --> 00:02:46,560
+As always, this isn't financial advice.
+
+62
+00:02:46,880 --> 00:02:49,517
+Thanks so much for watching, and I'll see you tomorrow!
